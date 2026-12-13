@@ -22,6 +22,13 @@ function openPanel(name) {
   overlay.classList.add('active');
   document.getElementById('panel-' + name).classList.add('active');
   document.body.classList.add('panel-open');
+
+  if (name === 'resume') {
+    const resumeFrame = document.querySelector('#panel-resume iframe');
+    if (resumeFrame && !resumeFrame.hasAttribute('src')) {
+      resumeFrame.src = resumeFrame.dataset.src;
+    }
+  }
 }
 
 /**

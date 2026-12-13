@@ -186,6 +186,10 @@ body.panel-open { overflow: hidden; }
   font-size: 12px; color: var(--ink-dim); text-decoration: none;
   transition: color 0.2s; letter-spacing: 0.04em;
 }
+.social-link-button {
+  padding: 0; border: 0; background: none;
+  font-family: inherit; cursor: pointer;
+}
 .social-link:hover { color: var(--ink); }
 .social-link svg {
   width: 15px; height: 15px; stroke: currentColor; fill: none;
